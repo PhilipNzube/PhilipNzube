@@ -6,11 +6,14 @@
 - 👨‍💻 My projects and work are at [philip-nzube-portfolio-site.netlify.app](https://philip-nzube-portfolio-site.netlify.app)
 - 📱 My apps on Google Play: [Velarius](https://play.google.com/store/apps/details?id=com.velarius.education) and [Froot-az](https://play.google.com/store/apps/details?id=com.frootaz_place.frootaz_place)
 - 🎮 My Unity shooter: [IMMUNOCALYPSE](https://github.com/PhilipNzubeOrg/IMMUNOCALYPSE)
-- 📫 Reach me at Onwubaliliphilip@gmail.com
+- 📫 Reach me at <a href="mailto:Onwubaliliphilip@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>Onwubaliliphilip@gmail.com</a>
 - ⚡ Fun fact: I like anime almost as much as I like code
 
-### Connect with me
-[LinkedIn](https://www.linkedin.com/in/philipnzube) · [X](https://twitter.com/Philip_nzube)
+<h3>Connect with me</h3>
+<p>
+  <a href="https://www.linkedin.com/in/philipnzube"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/Philip_nzube"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+</p>
 
 <h3>Languages and Tools</h3>
 <p>
